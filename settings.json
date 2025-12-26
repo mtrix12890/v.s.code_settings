@@ -1,0 +1,43 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.defaultFormatter": "ecmel.vscode-html-css",
+    "editor.fontFamily": "sans",
+    "workbench.colorCustomizations": {},
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "[css]": {
+        "editor.defaultFormatter": "vscode.css-language-features"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "C_Cpp.debugShortcut": false,
+    "editor.insertSpaces": true,
+    "files.trimFinalNewlines": true,
+    "editor.detectIndentation": true,
+    "files.trimTrailingWhitespace": false,
+    "editor.multiCursorModifier": "ctrlCmd",
+    "window.newWindowDimensions": "fullscreen",
+    "liveServer.settings.CustomBrowser": "chrome",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "liveServer.settings.donotVerifyTags": true,
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.mouseWheelZoom": true,
+    "files.autoSave": "afterDelay",
+    "workbench.editor.showTabs": "none",
+    "workbench.commandPalette.showAskInChat": false,
+    "workbench.commandPalette.experimental.askChatLocation": "quickChat",
+    "editor.minimap.enabled": false,
+    "window.menuBarVisibility": "compact",
+    "workbench.statusBar.visible": false,
+    "workbench.sideBar.location": "right",
+    "workbench.colorTheme": "Atom Material Theme"
+}
